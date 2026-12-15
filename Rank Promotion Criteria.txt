@@ -12,19 +12,4 @@ The Hunter Association classifies ranks based on the hunter's levels.
 so to be officially classified as c rank or b rank, you need to reach the level threshold and then take a promotion exam at the association.
 even if you reach level 127, if you don't officially take the rank promotion exam, your official license by the association will still be E rank and you won't be allowed to take higher rank gates with a party or alone.
 
-
-
-Rank Promotion Criteria:
-
-- F to E: 
-- E to D:
-- D to C: 
-- C to B:
-- B to A: 
-- A to S:
-- S to SS:
-- SS to SSS: Undefined criteria; achieved only once by First Hunter against extinction level threat.
-
-clearing a gate 2 ranks higher than your current rank counts as a notable feat and counts as 2 clears towards your rank promotion criteria. 
-
-Once a hunter completes the criteria need to rank up, they can come down to the association any time to take the exam.
+Once a hunter reaches the level threshold for a rank, they can come down to the association any time to take the promotion exam.
