@@ -1,0 +1,30 @@
+The Hunter Association classifies ranks based on the hunter's levels.
+
+1-50(F-Rank)
+51-125(E-Rank)
+126-225(D-Rank)
+226-350(C-Rank)
+351-500(B-Rank)
+501-700(A-Rank)
+701-950(S-Rank)
+951-999(SS-Rank)
+
+so to be officially classified as c rank or b rank, you need to reach the level threshold and then take a promotion exam at the association.
+even if you reach level 127, if you don't officially take the rank promotion exam, your official license by the association will still be E rank and you won't be allowed to take higher rank gates with a party or alone.
+
+
+
+Rank Promotion Criteria:
+
+- F to E: 
+- E to D:
+- D to C: 
+- C to B:
+- B to A: 
+- A to S:
+- S to SS:
+- SS to SSS: Undefined criteria; achieved only once by First Hunter against extinction level threat.
+
+clearing a gate 2 ranks higher than your current rank counts as a notable feat and counts as 2 clears towards your rank promotion criteria. 
+
+Once a hunter completes the criteria need to rank up, they can come down to the association any time to take the exam.

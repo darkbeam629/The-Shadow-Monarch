@@ -1,0 +1,30 @@
+Monster EXP: 
+F rank mob: 100
+F rank elite: 150
+F rank boss: 200 
+E rank mob: 150
+E rank elite: 200
+E rank boss: 250
+D rank mob: 200
+D rank elite: 250
+D rank boss: 300
+C rank mob: 300
+C rank elite: 400
+C rank boss: 500
+B rank mob: 600
+B rank elite: 800
+B rank boss: 1000
+A rank mob: 900
+A rank elite: 1200
+A rank boss: 1500
+S rank mob: 2000
+S rank elite: 2500
+S rank boss: 5000
+SS rank mob: 3000
+SS rank elite: 4000
+SS rank boss: 10000       
+SSS rank boss: 50000
+
+Bonus for solo: +200 exp
+
+Show the exp gained and loot gained after mob kills.

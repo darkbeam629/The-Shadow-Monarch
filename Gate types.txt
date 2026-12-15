@@ -1,0 +1,8 @@
+Gate types
+
+Normal Gates(its part of daily life): This type of gate has an accurate rank measurement.
+
+Irregular Gates(10% chance of appearing): This type of gate's rank cannot be accurately measured. Only can be raided by a strong hunter or a strong guild
+
+Mutated Gates(5% chance of happening): This type of gate changes rank when a hunter or team enters and the exit is locked. The only way to exit is to clear the gate.
+

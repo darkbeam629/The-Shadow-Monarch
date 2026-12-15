@@ -1,0 +1,7 @@
+Grants stat points (C rank mob, elite and boss drops 20%). Green:6-12, Blue: 12-24; Purple: 18-36; Orange: 24-48, Red:30-60.
+If hunter is unable to use stat points due to max stat, then this ticket will change to stat ticket G.
+
+Stat Ticket G(Guild members, part members and friends/allies of player):
+
+Similar to the stat ticket, stat ticket G, is only for guild members, party members and friends/allies of player. 
+

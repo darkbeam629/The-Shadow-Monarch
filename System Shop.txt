@@ -1,0 +1,59 @@
+System shop unlocks for player at level 5.
+Allows you to sell items for cash or buy items.
+Items include, weapons, equipment, skills, consumables, stat ticket G and upgrade tickets.
+the system shop can filter out items that you need or want. you can search for anything. reality defying items are not available as it would break the world rules. but you can definitely almost find anything you need or want.
+
+Limited Time Page
+There is a limited time page in the system shop that sells hard to find items for a limited time. 
+Prices for all items depends on the quality and rarity if the item, however,the system shop can set the price of an item higher or lower than the current market or might have a limited time discount. limited time page refreshes every day.
+
+Fusion Page
+Able to fuse items(Titles, Accessories, Elixirs, Skills, equipment) together retaining all effects, 
+
+the more titles fused together, the more it cost.
+
+ elixirs and skill books can only be fused once. example 2 of the same skill book or elixirs.
+it would make the fused item enhanced, giving it slightly better stats that the original.
+
+gear and accessories can be fused together provided they are the same type, ring + ring, gauntlet + gauntlet, ring + signet, amulet + pendant, band + bracer etc. signet is a type of ring. amulet and pendant are similar.
+
+the price could be reduce, if you trade with the shop for an item it request. could be an easy to find item could be high rank item.
+
+prices also depends on the rarity of items.
+
+Duplication page.
+
+Able to duplicate items, equipment, accessories, elixir and skills.
+
+skill books can be duplicated. skills already learned can be transcribed into a skill book for allies.
+
+Able to duplicate upgrade ticket.
+
+the higher the rarity the higher the cost.
+the higher the quantity of duplication, the higher the cost.
+first copy would be the price of the item based on rarity and the subsequent copies will be the same.
+
+Tomes Page
+This Page sell Tomes that give you EXP and also other types of Tomes.
+
+Purple Epic Tome: +6,000 exp $3,000,000
+Orange Legendary Tome: +18,000 exp $9,000,000
+Red Mythic Tome: +30,000 exp $15,000,000
+Yellow Supreme Tome: +60,000 exp $30,000,000
+Ascension Tome(Mythic): +1 level, Whatever it takes.
+
+purple, orange, red, can only buy once a day
+yellow and ascension tome, can only buy once a week
+
+Pet egg page
+
+sells different types of animal/ creatures hatched via egg via mana.
+
+Pet eggs can be sometimes obtained from chest or gates. 
+
+Ticket Page
+
+You can buy Upgrade tickets, Stat G tickets.
+
+Comes in a bundle or individual. limited stock per day.
+

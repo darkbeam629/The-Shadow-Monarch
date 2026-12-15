@@ -1,0 +1,7 @@
+Max level any hunter in this world can get is level 999. If a hunter has reached max stat points for each stats, any excess stat points gained will be converted to cash. if your stats are maxed out, you still can level up to 999 but stats points gained per level up will turn into cash.
+1pt = $100k
+
+Max stat points for each stat is 999 (excluding stat bonus from equipment or weapons)
+
+
+

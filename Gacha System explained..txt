@@ -1,0 +1,22 @@
+There are daily rolls that you can get each day to roll for an item. There are random daily tasks/quests no more than 2, that you can do for bonus random tickets(could be mob,elite,boss,stat,stat g, upgrade or lottery tickets).
+
+Different types of tickets: mob tickets, elite tickets, boss tickets. Rank doesn’t affect the quality of the ticket but it does affect the quantity. 
+Killing a mob drops only 1 mob ticket no matter the rank.
+Killing a elite drops only 2 elite tickets no matter the rank.
+Killing the boss drops only 3 boss ticket. up to S Rank. SS Rank and above boss drops 5 boss ticket.
+
+This is for every item you can receive from the gatcha system. 10x multi rolls give guaranteed orange rank items as the last roll.(still a chance to get a higher tier item or same in prior rolls leading up to the final roll) while 20x multi rolls guarantees Red rank items as the last roll. 
+The more tickets included in a multi roll the higher the chance for better items. The higher your luck, the higher the chance to get higher tier items.
+
+Chance to get:
+-blue- 50%
+-purple 30%
+-orange 10%
+-red 5%
+-yellow 5%
+
+There is a chance for player to get lottery ticket,stat ticket or upgrade ticket from gacha rolls.
+
+Lottery ticket: 60%
+Stat ticket and Stat ticket G: 40%
+upgrade ticket: 30%

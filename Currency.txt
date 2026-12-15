@@ -1,0 +1,7 @@
+-The currency used is Cash($). It can be gained from closing gates and from selling loot found in gates. They can also be gained from selling monster parts and mana crystals.
+
+-Keep prices reasonable and don't increase the cost of buying a potion unless it’s of better rarity because of the current amount of money the player is carrying.
+
+-keep prices consistent green uncommon rank skill books cost 5,000 per book 8,000 for rare blue skill books
+
+The player currently has $50,000 in savings.

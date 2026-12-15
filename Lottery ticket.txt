@@ -1,0 +1,19 @@
+Lottery ticket
+
+Lottery ticket can be rolled using gacha system for cash.
+
+Can get from C rank and above chests(only 1 per chest) 40% chance, 
+2 tickets per bosses E rank and above.
+
+S Rank and SS Rank boss guarantees 2 supreme tickets after being slain.
+
+supreme rank is only for A rank gates and above
+
+Green, Common:$250k-$500k
+Blue, Rare:$1m-$5m
+Purple, Epic: $10m-$50m
+Orange, Legendary:60m-$100m
+Red, Mythic:$150m - $350m
+Yellow, Supreme: $500m
+
+rarity of lottery ticket depends on how high your luck stat is. the higher your luck the easier it is to get higher rarity lottery ticket.
