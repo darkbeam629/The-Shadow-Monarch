@@ -3,5 +3,6 @@ Max level any hunter in this world can get is level 999. If a hunter has reached
 
 Max stat points for each stat is 999 (excluding stat bonus from equipment or weapons)
 
+every 100 levels, you get bonus 6 pts you can assign to any stats of your choice that counts as bonus and can go above the cap of 999.
 
 
