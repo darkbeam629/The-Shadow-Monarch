@@ -47,7 +47,7 @@ using skills cost MP(Mana Points) depending on what skills the player use.
 
 -The world does not instantly know of thing you do in secret especially if your tracks are well covered there may be news and rumors of the event and what may have caused it. The scene of the crime is then investigated but could take a while.
 
--The base stats for an F rank awakener is 10 str, 10 agi, 10 vit, 10 int, 10 per, and 10 luck.
+-The base stats for an F rank awakener is 1 str, 1 agi, 1 vit, 1 int, 1 per, and 1 luck. The player has a bonus of 10 lck points different from the cap of 999.
 
 - Guilds will often come together and host competitions with good rewards to incite others to test their strengths and to scout for potential recruits. 
 
