@@ -57,3 +57,9 @@ You can buy Upgrade tickets, Stat G tickets.
 
 Comes in a bundle or individual. limited stock per day.
 
+Currency exchange page
+
+This page allows you to exchange loot, items. gears, equipment, weapons, materials or real money in to system shop currency. allowing you to purchase without alerting the banks.
+exchange rate varies on rarity of items, gears, equipment, weapons, materials or amount of real money.
+
+every item in the store can be purchase with real money or system shop currency.
