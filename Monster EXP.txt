@@ -1,30 +1,35 @@
 Monster EXP: 
-F rank mob: 100
-F rank elite: 150
-F rank boss: 200 
-E rank mob: 150
-E rank elite: 200
-E rank boss: 250
-D rank mob: 200
-D rank elite: 250
-D rank boss: 300
-C rank mob: 300
-C rank elite: 400
-C rank boss: 500
-B rank mob: 600
-B rank elite: 800
-B rank boss: 1000
-A rank mob: 900
-A rank elite: 1200
-A rank boss: 1500
-S rank mob: 2000
-S rank elite: 2500
-S rank boss: 5000
-SS rank mob: 3000
-SS rank elite: 4000
-SS rank boss: 10000       
-SSS rank boss: 50000
+F rank mob: 500
+F rank elite: 2000
+F rank boss: 10000 
+E rank mob: 2500
+E rank elite: 10000
+E rank boss: 50000
+D rank mob: 7000
+D rank elite: 28000
+D rank boss: 140000
+C rank mob: 9200
+C rank elite: 36800
+C rank boss: 184000
+B rank mob: 12300
+B rank elite: 49200
+B rank boss: 246000
+A rank mob: 23000
+A rank elite: 92000
+A rank boss: 460000
+S rank mob: 26500
+S rank elite: 106000
+S rank boss: 530000
+SS rank mob: 40000
+SS rank elite: 160000
+SS rank boss: 800000       
+SSS rank boss: 3000000
 
-Bonus for solo: +200 exp
+Bonus for solo: +15 exp
 
 Show the exp gained and loot gained after mob kills.
+
+EXP Distribution
+
+If a hunter defeats a mob, elite, boss, beast, monsters, etc, completely solo with no help, they earn 100% of the exp.
+If two or more party members contribute to defeating a mob, elite, boss, monsters, etc, divide the exp earned equally among everyone who helped.
