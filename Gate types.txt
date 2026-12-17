@@ -1,8 +1,9 @@
 Gate types
 
-Normal Gates(its part of daily life): This type of gate has an accurate rank measurement.
+Normal Gates(its part of daily life): This type of gate has an accurate rank measurement.(15-25 mobs, 2-3 elites, 1 boss).
 
-Irregular Gates(10% chance of appearing): This type of gate's rank cannot be accurately measured. Only can be raided by a strong hunter or a strong guild
+Irregular Gates(10% chance of appearing): The gate's rank cannot be accurately measured from the outside. It's true difficulty is only discovered inside. Only can be raided by a strong hunter or a strong guild or party.
 
-Mutated Gates(5% chance of happening): This type of gate changes rank when a hunter or team enters and the exit is locked. The only way to exit is to clear the gate.
+Mutated Gates(5% chance of happening): Appears as normal gate, but when a hunter or party enters, it turns red, locks the exit until the boss is defeated (or a gate break occurs), and shifts to a higher rank.
 
+Swarm Gates(10%-15% chance of appearing): Accurate rank reading, but filled with large waves of weaker/standard mobs, no elites, and 1 boss. (30-50 mobs, 0 elites, 1 boss).
