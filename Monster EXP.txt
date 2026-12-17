@@ -25,7 +25,7 @@ SS rank elite: 160000
 SS rank boss: 800000       
 SSS rank boss: 3000000
 
-Bonus for solo: +15 exp
+Bonus for solo: +15% exp
 
 Show the exp gained and loot gained after mob kills.
 
