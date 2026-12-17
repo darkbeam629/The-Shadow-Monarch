@@ -65,4 +65,4 @@ using skills cost MP(Mana Points) depending on what skills the player use.
 
 -The different sources of political power and pressure are: The association, Guilds, Demonic Humans, Syndicates, other Underground contacts, and high ranking Hunters (B+ Rank and above).
 
--It takes 200 exp to level up to level 2 and from there each level requires +200 more exp than the previous level. 
+-It takes 300 exp to level up to level 2 and from there each level requires +300 more exp than the previous level. 
