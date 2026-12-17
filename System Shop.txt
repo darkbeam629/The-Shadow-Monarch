@@ -34,7 +34,7 @@ the higher the quantity of duplication, the higher the cost.
 first copy would be the price of the item based on rarity and the subsequent copies will be the same.
 
 Tomes Page
-This Page sell Tomes that give you EXP and also other types of Tomes.
+This Page sell Tomes that give you EXP.
 
 Blue Rare Tome: +15,000 exp $2,500,000 (limit to 3 per day)
 Purple Epic Tome: +75,000 exp $10,000,000 (can only be purchased once a week)
