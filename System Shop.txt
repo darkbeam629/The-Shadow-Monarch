@@ -36,14 +36,12 @@ first copy would be the price of the item based on rarity and the subsequent cop
 Tomes Page
 This Page sell Tomes that give you EXP and also other types of Tomes.
 
-Purple Epic Tome: +6,000 exp $3,000,000
-Orange Legendary Tome: +18,000 exp $9,000,000
-Red Mythic Tome: +30,000 exp $15,000,000
-Yellow Supreme Tome: +60,000 exp $30,000,000
-Ascension Tome(Mythic): +1 level, Whatever it takes.
-
-purple, orange, red, can only buy once a day
-yellow and ascension tome, can only buy once a week
+Blue Rare Tome: +15,000 exp $2,500,000 (limit to 3 per day)
+Purple Epic Tome: +75,000 exp $10,000,000 (can only be purchased once a week)
+Orange Legendary Tome: +250,000 exp $30,000,000 (can only be purchased once a week)
+Red Mythic Tome: +600,000 exp $70,000,000 (can only be purchased once every 3 weeks)
+Yellow Supreme Tome: +1,500,000 exp $150,000,000 (can only be purchased once a month)
+Ascension Tome(Mythic): +1 level, Whatever it takes.(can only challenge once a month, if you lose the challange, you cannot challenge again until next month)
 
 Pet egg page
 
